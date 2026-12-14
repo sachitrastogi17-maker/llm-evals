@@ -1,0 +1,120 @@
+test,passed,output
+top_countries life_exp 2007 world highest 5,1,"Highest 5 by life expectancy (years), 2007:
+1. Japan: 82.6
+2. Hong Kong, China: 82.2
+3. Iceland: 81.8
+4. Switzerland: 81.7
+5. Australia: 81.2"
+top_countries gdp_per_capita 1952 Europe highest 3,1,"Highest 3 by GDP per capita (US$, inflation-adjusted), 1952, Europe:
+1. Switzerland: $14,734
+2. Norway: $10,095
+3. United Kingdom: $9,980"
+top_countries population 1977 Asia lowest 4,1,"Lowest 4 by population, 1977, Asia:
+1. Bahrain: 297,410
+2. Oman: 1,004,533
+3. Kuwait: 1,140,357
+4. West Bank and Gaza: 1,261,091"
+top_countries life_exp 1982 Africa lowest 5,1,"Lowest 5 by life expectancy (years), 1982, Africa:
+1. Sierra Leone: 38.4
+2. Guinea-Bissau: 39.3
+3. Angola: 39.9
+4. Niger: 42.6
+5. Mozambique: 42.8"
+top_countries gdp_per_capita 2007 Americas highest 5,1,"Highest 5 by GDP per capita (US$, inflation-adjusted), 2007, Americas:
+1. United States: $42,952
+2. Canada: $36,319
+3. Puerto Rico: $19,329
+4. Trinidad and Tobago: $18,009
+5. Chile: $13,172"
+top_countries population 2007 Oceania highest 2,1,"Highest 2 by population, 2007, Oceania:
+1. Australia: 20,434,176
+2. New Zealand: 4,115,771"
+compare_countries population 2007,1,"population, 2007:
+- China: 1,318,683,096
+- India: 1,110,396,331
+- Japan: 127,467,972"
+compare_countries gdp_per_capita 1992,1,"GDP per capita (US$, inflation-adjusted), 1992:
+- Mexico: $9,472
+- Argentina: $9,308
+- Chile: $7,596
+- Brazil: $6,950"
+compare_countries life_exp 1962,1,"life expectancy (years), 1962:
+- Kenya: 47.9
+- Nigeria: 39.4"
+country_profile India,1,"India (Asia)
+- life expectancy (years): 64.7 in 2007 (1952: 37.4, +73%); rank 26 of 33 in Asia
+- population: 1,110,396,331 in 2007 (1952: 372,000,000, +198%); rank 2 of 33 in Asia
+- GDP per capita (US$, inflation-adjusted): $2,452 in 2007 (1952: $547, +349%); rank 25 of 33 in Asia"
+country_profile Germany,1,"Germany (Europe)
+- life expectancy (years): 79.4 in 2007 (1952: 67.5, +18%); rank 13 of 30 in Europe
+- population: 82,400,996 in 2007 (1952: 69,145,952, +19%); rank 1 of 30 in Europe
+- GDP per capita (US$, inflation-adjusted): $32,170 in 2007 (1952: $7,144, +350%); rank 12 of 30 in Europe"
+country_profile Brazil,1,"Brazil (Americas)
+- life expectancy (years): 72.4 in 2007 (1952: 50.9, +42%); rank 16 of 25 in Americas
+- population: 190,010,647 in 2007 (1952: 56,602,560, +236%); rank 2 of 25 in Americas
+- GDP per capita (US$, inflation-adjusted): $9,066 in 2007 (1952: $2,109, +330%); rank 12 of 25 in Americas"
+country_profile Egypt,1,"Egypt (Africa)
+- life expectancy (years): 71.3 in 2007 (1952: 41.9, +70%); rank 6 of 52 in Africa
+- population: 80,264,543 in 2007 (1952: 22,223,309, +261%); rank 2 of 52 in Africa
+- GDP per capita (US$, inflation-adjusted): $5,581 in 2007 (1952: $1,419, +293%); rank 10 of 52 in Africa"
+trend Japan life_exp,1,"Japan, life expectancy (years):
+1952: 63.0
+1957: 65.5
+1962: 68.7
+1967: 71.4
+1972: 73.4
+1977: 75.4
+1982: 77.1
+1987: 78.7
+1992: 79.4
+1997: 80.7
+2002: 82.0
+2007: 82.6
+Change 1952 to 2007: +31%"
+trend Ghana gdp_per_capita,1,"Ghana, GDP per capita (US$, inflation-adjusted):
+1952: $911
+1957: $1,044
+1962: $1,190
+1967: $1,126
+1972: $1,178
+1977: $993
+1982: $876
+1987: $847
+1992: $925
+1997: $1,005
+2002: $1,112
+2007: $1,328
+Change 1952 to 2007: +46%"
+trend Mexico population,1,"Mexico, population:
+1952: 30,144,317
+1957: 35,015,548
+1962: 41,121,485
+1967: 47,995,559
+1972: 55,984,294
+1977: 63,759,976
+1982: 71,640,904
+1987: 80,122,492
+1992: 88,111,030
+1997: 95,895,146
+2002: 102,479,927
+2007: 108,700,891
+Change 1952 to 2007: +261%"
+list_countries Africa,1,"52 countries in Africa:
+Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Central African Republic, Chad, Comoros, Congo, Dem. Rep., Congo, Rep., Cote d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Reunion, Rwanda, Sao Tome and Principe, Senegal, Sierra Leone, Somalia, South Africa, Sudan, Swaziland, Tanzania, Togo, Tunisia, Uganda, Zambia, Zimbabwe"
+list_countries Americas,1,"25 countries in Americas:
+Argentina, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Trinidad and Tobago, United States, Uruguay, Venezuela"
+list_countries Asia,1,"33 countries in Asia:
+Afghanistan, Bahrain, Bangladesh, Cambodia, China, Hong Kong, China, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Korea, Dem. Rep., Korea, Rep., Kuwait, Lebanon, Malaysia, Mongolia, Myanmar, Nepal, Oman, Pakistan, Philippines, Saudi Arabia, Singapore, Sri Lanka, Syria, Taiwan, Thailand, Vietnam, West Bank and Gaza, Yemen, Rep."
+list_countries Europe,1,"30 countries in Europe:
+Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Montenegro, Netherlands, Norway, Poland, Portugal, Romania, Serbia, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Turkey, United Kingdom"
+list_countries Oceania,1,"2 countries in Oceania:
+Australia, New Zealand"
+error: misspelled country suggests the right one,1,"Unknown country 'Inda'. Did you mean: India, Indonesia, Uganda?"
+error: alias 'USA' is understood,1,"United States (Americas)
+- life expectancy (years): 78.2 in 2007 (1952: 68.4, +14%); rank 6 of 25 in Americas
+- population: 301,139,947 in 2007 (1952: 157,553,000, +91%); rank 1 of 25 in Americas
+- GDP per capita (US$, inflation-adjusted): $42,952 in 2007 (1952: $13,990, +207%); rank 1 of 25 in Americas"
+error: unknown metric lists valid ones,1,"Unknown metric 'gdp'. Use one of: life_exp, population, gdp_per_capita."
+error: year without data,1,"No data for 2010. Years available: 1952, 1957, 1962, 1967, 1972, 1977, 1982, 1987, 1992, 1997, 2002, 2007."
+error: write SQL refused,1,Only a single read-only SELECT query is allowed.
+error: CTE that writes refused,1,SQL error: attempt to write a readonly database
