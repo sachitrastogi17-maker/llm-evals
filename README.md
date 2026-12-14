@@ -30,8 +30,11 @@ Two evaluation tools with fixed test sets and code-based graders: **SQL Copilot 
 | Apna GPT | Real words in generated text | 87.5% vs 32.5% baseline |
 | Apna GPT | Speaker lines in play format | 91.4% vs 55.7% baseline |
 | Pandas Docs RAG | Correct page in top 5 (40 questions) | 67.5% with query rewriting vs 42.5% keyword search |
-| Data Analyst Agent | Accuracy on 50 SQL questions | single attempt 15/50; agent version 2 to be published |
+| Pandas Docs RAG | Answers that use a correct pandas function (40 questions) | 77.5% |
+| Data Analyst Agent | Accuracy on 50 SQL questions | agent 30/50 vs single attempt 15/50 |
 | Gapminder MCP Server | Contract tests through an MCP client | 27/27 passed |
+
+The full scorecard is in `suite results - Sachit Rastogi`.
 
 ## Run
 
